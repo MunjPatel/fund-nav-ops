@@ -1,0 +1,86 @@
+layer,break_type,key,counterparty,detail
+trade,missing_at_pb,T000192,PB,
+trade,missing_at_pb,T000181,PB,
+trade,missing_at_pb,T000046,PB,
+trade,missing_at_pb,T001031,PB,
+trade,missing_at_pb,T000367,PB,
+trade,missing_at_pb,T001049,PB,
+trade,quantity_mismatch,T000093,PB,
+trade,quantity_mismatch,T000070,PB,
+trade,quantity_mismatch,T000653,PB,
+trade,quantity_mismatch,T000580,PB,
+trade,quantity_mismatch,T000681,PB,
+trade,quantity_mismatch,T001089,PB,
+trade,price_mismatch,T000862,PB,
+trade,price_mismatch,T000756,PB,
+trade,price_mismatch,T000143,PB,
+trade,price_mismatch,T000006,PB,
+trade,price_mismatch,T000763,PB,
+trade,price_mismatch,T000539,PB,
+trade,duplicate_at_pb,T000038,PB,
+trade,duplicate_at_pb,T001002,PB,
+trade,duplicate_at_pb,T001153,PB,
+trade,duplicate_at_pb,T000477,PB,
+trade,duplicate_at_pb,T000292,PB,
+trade,duplicate_at_pb,T000425,PB,
+trade,commission_mismatch,T001104,ADMIN,
+trade,commission_mismatch,T000893,ADMIN,
+trade,commission_mismatch,T000924,ADMIN,
+trade,commission_mismatch,T000125,ADMIN,
+trade,commission_mismatch,T000455,ADMIN,
+trade,commission_mismatch,T000746,ADMIN,
+nav,stale_price,2025-10-14,ADMIN,JPM priced at prior close
+nav,stale_price,2025-09-26,ADMIN,MSFT priced at prior close
+nav,stale_price,2026-07-28,ADMIN,JPM priced at prior close
+nav,mgmt_fee_rate,2026-05-01,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-04,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-05,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-06,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-07,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-08,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-11,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-12,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-13,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-14,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-15,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-18,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-19,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-20,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-21,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-22,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-25,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-26,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-27,ADMIN,175 bps applied vs 150 bps LPA
+nav,mgmt_fee_rate,2026-05-28,ADMIN,175 bps applied vs 150 bps LPA
+nav,opex_not_accrued,2025-10-01,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-02,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-03,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-06,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-07,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-08,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-09,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-10,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-13,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-14,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-15,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-16,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-17,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-20,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-21,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-22,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-23,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-24,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-27,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-28,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-29,ADMIN,operating expense accrual omitted
+nav,opex_not_accrued,2025-10-30,ADMIN,operating expense accrual omitted
+nav,dividend_not_booked,2026-02-02,ADMIN,"XOM dividend -35,774"
+nav,dividend_not_booked,2026-02-03,ADMIN,"XOM dividend -35,774"
+nav,dividend_not_booked,2026-02-04,ADMIN,"XOM dividend -35,774"
+nav,dividend_not_booked,2026-02-05,ADMIN,"XOM dividend -35,774"
+nav,dividend_not_booked,2026-02-06,ADMIN,"XOM dividend -35,774"
+nav,dividend_not_booked,2026-02-09,ADMIN,"XOM dividend -35,774"
+nav,dividend_not_booked,2026-02-10,ADMIN,"XOM dividend -35,774"
+nav,dividend_not_booked,2026-02-11,ADMIN,"XOM dividend -35,774"
+nav,dividend_not_booked,2026-02-12,ADMIN,"XOM dividend -35,774"
+nav,dividend_not_booked,2026-02-13,ADMIN,"XOM dividend -35,774"

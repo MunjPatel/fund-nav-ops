@@ -1,0 +1,12 @@
+ticker,first_seen,last_seen,days_open,max_abs_diff,root_cause
+AAPL,2025-04-17,2026-12-08,429,36644,T000038 (duplicate_at_pb)
+MS,2025-04-17,2026-12-08,429,14701,T000046 (missing_at_pb)
+BAC,2025-05-01,2026-12-08,419,1430,T000070 (quantity_mismatch)
+AMZN,2025-05-15,2026-01-14,175,100,T000093 (quantity_mismatch)
+NVDA,2025-07-03,2026-12-08,374,708,T000192 (missing_at_pb)
+JPM,2025-10-30,2026-12-08,289,188769,T000425 (duplicate_at_pb)
+META,2026-02-19,2026-12-08,209,289,T000653 (quantity_mismatch)
+AMZN,2026-03-05,2026-12-08,199,100,"T000093 (quantity_mismatch), T000580 (quantity_mismatch), T000681 (quantity_mismatch)"
+COP,2026-08-13,2026-12-08,84,24068,T001002 (duplicate_at_pb)
+MSFT,2026-10-01,2026-12-08,49,100,T001089 (quantity_mismatch)
+XOM,2026-10-29,2026-12-08,29,850,T001153 (duplicate_at_pb)

@@ -1,0 +1,62 @@
+{
+  "trade_detection": {
+    "layer": "trade",
+    "injected": 30,
+    "flagged": 30,
+    "true_positive": 30,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "nav_detection": {
+    "layer": "nav",
+    "injected": 54,
+    "tolerance_only": {
+      "flagged": 42,
+      "true_positive": 42,
+      "precision": 1.0,
+      "recall": 0.7778
+    },
+    "with_component_check": {
+      "flagged": 54,
+      "true_positive": 54,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "precision": 1.0,
+    "recall": 1.0,
+    "driver_attribution_accuracy": 1.0
+  },
+  "periods": {
+    "as_of": "2026-12-08",
+    "daily": 0.0008544400687617859,
+    "mtd": 0.014534692549599715,
+    "ytd": 0.08326259754175691,
+    "itd": 0.028016158263763025
+  },
+  "mwr": 0.016504898184550452,
+  "net": {
+    "total_return": 0.028016158263763025,
+    "cagr": 0.01393916532525119,
+    "ann_vol": 0.05521972453431658,
+    "sharpe": -0.4461248472202798,
+    "sortino": -0.6917302519337706,
+    "max_drawdown": -0.09549629823279193,
+    "calmar": 0.1459655042467887,
+    "hit_rate": 0.4532803180914513,
+    "best_day": 0.01060620573501092,
+    "worst_day": -0.011386476898993747
+  },
+  "gross": {
+    "total_return": 0.06971282802599177,
+    "cagr": 0.03433851040632829,
+    "ann_vol": 0.056890443333980294,
+    "sharpe": -0.0812181253536455,
+    "sortino": -0.15227496892038994,
+    "max_drawdown": -0.09438396586531672,
+    "calmar": 0.3638172023342226,
+    "hit_rate": 0.46322067594433397,
+    "best_day": 0.010650816233050309,
+    "worst_day": -0.011338934111571608
+  },
+  "total_fees": 2084260.320562644
+}

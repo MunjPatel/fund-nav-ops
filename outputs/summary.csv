@@ -1,0 +1,21 @@
+item,value
+Trades booked,1226.0
+Trade breaks flagged,30.0
+Trade-break precision,1.0
+Trade-break recall,1.0
+Position break episodes,11.0
+Cash break events,23.0
+Cash events explained by a trade break,23.0
+NAV days outside 0.5bp tolerance,42.0
+NAV recall: tolerance check only,0.7778
+NAV recall: + component recompute,1.0
+NAV-check precision,1.0
+NAV driver attribution accuracy,1.0
+Ending NAV ($),53701515.7
+Ending NAV/share,102.8016
+Net TWR (ITD),0.028
+Gross TWR (ITD),0.0697
+"Money-weighted return (IRR, ann.)",0.0165
+Net Sharpe,-0.446
+Max drawdown (net),-0.0955
+Total fees paid ($),2084260.32
